@@ -62,3 +62,5 @@ Budget: at most 24 Kaggle GPU hours (T4 x2, private jobs named ct2x2-*).
 - The NVIDIA check failed at the install: `transcribe-cpp[cu12]` needs an extra package address, because that part is not on PyPI.
   The pages had the same wrong command, and also linked to ready-made programs that release 0.6.0 does not contain. Both
   corrected; the check is resubmitted with the right command.
+- NVIDIA check passed on Linux with a Tesla T4: Q8_0 at 118x real time, all six languages within 0.5 points of the original
+  format. Not tested: graphics cards on Windows, AMD and Intel cards.
