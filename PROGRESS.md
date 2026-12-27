@@ -51,3 +51,11 @@ Budget: at most 24 Kaggle GPU hours (T4 x2, private jobs named ct2x2-*).
   least. Chosen: last snapshot, 70% trained and 30% original. All options are in logs/pick.json.
 - Full test: Welsh 28.2 / 28.5 and Swahili 16.9 / 23.8 (FLEURS / CV), better than Rumble 2.1, 2.2 and 2.3 everywhere.
   Gate FAILED on nl, pl, pt and vi (0.4 to 0.7 points worse on FLEURS). Word timing moved 5 ms on average (limit 20).
+- Published on Hugging Face (three repos) and GitHub. A fresh download of all three was identical to the local files.
+- Builds, 120 FLEURS clips, M4: all within 0.8 points of the original format (limit 1.5).
+- The Linux check waited for hours in Kaggle's queue, so it moved to GitHub's free machines, and Windows was added: the `formats`
+  job in ci.yml, with the 120 clips in the release `test-clips`. Q8_0 on the processor: Linux 9.0x and Windows 7.6x real
+  time, both within 1 point of the original format. The NVIDIA check (ct2x2-linux) is still queued.
+- Correction: the first Mac memory figures (1.5 to 4.1 GB) included the 1.3 GB test file. Measured again with the small set.
+  Mac speeds vary between runs (Q8_0: 10, 31, 31, 34 and 48x), so the pages give ranges.
+- Kaggle GPU quota used: 21.2 of 30 h.

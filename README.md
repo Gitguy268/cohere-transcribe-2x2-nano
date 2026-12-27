@@ -107,12 +107,14 @@ Word timestamps moved by 5 ms on average compared with the original, measured on
 
 | Build | Welsh | Swahili | Dutch | English | Polish | Greek | Speed | Memory |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Safetensors, fp32 | 24.0 | 15.3 | 6.0 | 6.4 | 5.6 | 8.0 | 20x | 4.1 GB |
-| GGUF F16 | 24.2 | 14.9 | 6.0 | 6.4 | 5.6 | 8.0 | 31x | 1.5 GB |
-| GGUF Q8_0 | 23.8 | 14.9 | 6.0 | 6.4 | 5.1 | 8.0 | 34x | 1.5 GB |
-| MLX 8-bit | 24.4 | 16.1 | 6.2 | 6.4 | 5.6 | 8.2 | 41x | 1.9 GB |
+| Safetensors, fp32 | 24.0 | 15.3 | 6.0 | 6.4 | 5.6 | 8.0 | 20 to 29x | 3.4 GB |
+| GGUF F16 | 24.2 | 14.9 | 6.0 | 6.4 | 5.6 | 8.0 | 31 to 49x | not measured |
+| GGUF Q8_0 | 23.8 | 14.9 | 6.0 | 6.4 | 5.1 | 8.0 | 10 to 48x | not measured |
+| MLX 8-bit | 24.4 | 16.1 | 6.2 | 6.4 | 5.6 | 8.2 | 31 to 52x | 3.9 GB |
+| GGUF Q8_0, Windows, processor only | 24.2 | 14.4 | 6.0 | 6.4 | 5.6 | 8.0 | 8x | 0.8 GB |
+| GGUF Q8_0, Linux, processor only | 24.0 | 14.9 | 6.0 | 6.4 | 5.6 | 8.2 | 9x | 0.9 GB |
 
-Error rate in percent on 20 FLEURS clips per language, one clip at a time. Speed is seconds of audio per second of work. The first four rows are a MacBook Air M4. Memory is the peak of the process and leaves out memory on a separate graphics card. GGUF and MLX traded places between runs, so treat them as equally fast on a Mac.
+Error rate in percent on 20 FLEURS clips per language, one clip at a time. Speed is seconds of audio per second of work. The first four rows are a MacBook Air M4; the Windows and Linux rows are GitHub's free 4-core machines. Mac speeds differed a lot between runs, so the table gives the range; Q8_0 fell to 10x in one run and was above 30x in the others. Treat GGUF and MLX as equally fast on a Mac. Memory is the peak of the process. macOS does not count all memory of the GGUF builds, so those are left out.
 
 ## Training
 
