@@ -1,4 +1,5 @@
-"""Score one build on 20 FLEURS test clips in each of 6 languages: python check_formats.py hf|mlx|gguf MODEL DATA [OUT.json]
+"""Score one build on 20 FLEURS test clips in each of 6 languages: python check_formats.py KIND MODEL DATA [OUT.json]
+KIND is hf, mlx, gguf, or gguf-cpu / gguf-cuda to force one device; MODEL is a path, or for gguf a file in the HF repo.
 Every engine gets one clip at a time and the language code. Speed = seconds of audio per second, after one warm-up clip."""
 import json
 import random
@@ -20,9 +21,12 @@ def engine(kind, path):
         from mlx_audio.stt import load
         model = load(path)
         return lambda x, code: model.generate(x, language=code).text
-    if kind == "gguf":
+    if kind.startswith("gguf"):
         import transcribe_cpp
-        session = transcribe_cpp.Model(path).session()
+        if not Path(path).exists():
+            from huggingface_hub import hf_hub_download
+            path = hf_hub_download("Lucasgitguy-co/cohere-transcribe-2x2-nano-GGUF", path)
+        session = transcribe_cpp.Model(path, backend=kind.partition("-")[2] or "auto").session()
         return lambda x, code: session.run(x, language=code).text
     import torch
     from common import load, pick_device, transcribe
