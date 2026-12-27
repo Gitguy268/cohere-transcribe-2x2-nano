@@ -1,0 +1,105 @@
+$ evaluate.py refs nano
+$ train.py label /kaggle/input/ct2x2-data /kaggle/working/labels
+kept {'ar': 187, 'de': 1175, 'el': 1002, 'en': 1312, 'es': 1351, 'fr': 1443, 'it': 1435, 'ja': 1049, 'ko': 1124, 'nl': 1224, 'pl': 1249, 'pt': 1353, 'vi': 256, 'zh': 1083} of 23460
+$ train.py bench /kaggle/input/ct2x2-data /kaggle/working/labels
+$ train.py fit /kaggle/input/ct2x2-data /kaggle/working/labels /kaggle/working/run --hours 8.5
+validation {"step": 0, "guard_errors": 441, "val-cv-cy": 101.22, "val-cv-sw": 97.97, "val-fleurs-ar": 10.59, "val-fleurs-cy": 100.12, "val-fleurs-de": 3.87, "val-fleurs-el": 9.94, "val-fleurs-en": 2.95, "val-fleurs-es": 2.38, "val-fleurs-fr": 3.8, "val-fleurs-it": 2.17, "val-fleurs-ja": 4.69, "val-fleurs-ko": 4.35, "val-fleurs-nl": 5.65, "val-fleurs-pl": 5.92, "val-fleurs-pt": 2.77, "val-fleurs-sw": 99.16, "val-fleurs-vi": 5.49, "val-fleurs-zh": 6.69}
+100 0.92 it/s {'ce': 1.323, 'norm': 49.132}
+200 0.71 it/s {'ce': 1.124, 'kd': 0.066, 'ctc': 0.0, 'edge': 0.013, 'norm': 72.354}
+300 0.77 it/s {'ce': 0.85, 'kd': 0.575, 'ctc': 0.0, 'edge': 0.06, 'norm': 169.716}
+400 0.74 it/s {'ce': 0.462, 'kd': 0.439, 'ctc': 0.0, 'edge': 0.017, 'norm': 69.138}
+0.76 steps/s: 21461 steps, 0.93 epochs, skipped 0
+500 1.04 it/s {'ce': 0.863, 'norm': 58.871}
+600 0.96 it/s {'ce': 1.529, 'kd': 1.365, 'ctc': 0.0, 'edge': 0.036, 'norm': 121.41}
+700 1.02 it/s {'ce': 1.472, 'kd': 2.767, 'ctc': 0.0, 'edge': 0.047, 'norm': 569.175}
+800 1.08 it/s {'ce': 1.484, 'kd': 2.936, 'ctc': 0.0, 'edge': 0.045, 'norm': 302.74}
+900 1.03 it/s {'ce': 1.54, 'kd': 1.766, 'ctc': 0.0, 'edge': 0.023, 'norm': 113.077}
+1000 1.06 it/s {'ce': 0.97, 'kd': 1.89, 'ctc': 0.0, 'edge': 0.068, 'norm': 181.433}
+1100 1.06 it/s {'ce': 1.474, 'kd': 2.035, 'ctc': 0.0, 'edge': 0.047, 'norm': 142.764}
+1200 1.06 it/s {'ce': 1.466, 'kd': 2.044, 'ctc': 0.0, 'edge': 0.037, 'norm': 155.068}
+1300 1.09 it/s {'ce': 1.156, 'norm': 26.62}
+1400 1.08 it/s {'ce': 1.403, 'kd': 1.297, 'ctc': 0.0, 'edge': 0.033, 'norm': 125.701}
+1500 1.04 it/s {'ce': 1.533, 'kd': 2.935, 'ctc': 0.0, 'edge': 0.067, 'norm': 540.363}
+1600 1.10 it/s {'ce': 1.073, 'norm': 27.088}
+1700 1.08 it/s {'ce': 1.027, 'norm': 23.45}
+1800 1.08 it/s {'ce': 1.652, 'kd': 1.767, 'ctc': 0.0, 'edge': 0.043, 'norm': 111.883}
+1900 1.13 it/s {'ce': 0.845, 'kd': 3.067, 'ctc': 0.0, 'edge': 0.055, 'norm': 323.442}
+2000 1.15 it/s {'ce': 1.872, 'kd': 2.332, 'ctc': 0.0, 'edge': 0.048, 'norm': 140.048}
+2100 1.11 it/s {'ce': 1.237, 'kd': 3.656, 'ctc': 0.0, 'edge': 0.095, 'norm': 218.518}
+2200 1.04 it/s {'ce': 0.99, 'kd': 0.614, 'ctc': 0.0, 'edge': 0.024, 'norm': 134.362}
+2300 1.09 it/s {'ce': 2.941, 'kd': 3.262, 'ctc': 0.0, 'edge': 0.04, 'norm': 134.075}
+2400 1.03 it/s {'ce': 2.404, 'kd': 3.129, 'ctc': 0.0, 'edge': 0.038, 'norm': 127.01}
+2500 1.08 it/s {'ce': 1.232, 'kd': 3.074, 'ctc': 0.0, 'edge': 0.121, 'norm': 175.814}
+2600 1.11 it/s {'ce': 1.05, 'kd': 2.829, 'ctc': 0.0, 'edge': 0.117, 'norm': 392.184}
+2700 1.05 it/s {'ce': 1.302, 'kd': 2.38, 'ctc': 0.0, 'edge': 0.046, 'norm': 119.892}
+2800 1.14 it/s {'ce': 2.351, 'kd': 2.303, 'ctc': 0.0, 'edge': 0.048, 'norm': 124.811}
+2900 1.11 it/s {'ce': 0.776, 'norm': 24.8}
+3000 1.09 it/s {'ce': 2.395, 'kd': 3.76, 'ctc': 0.0, 'edge': 0.04, 'norm': 193.046}
+3100 1.11 it/s {'ce': 0.712, 'norm': 19.354}
+3200 1.05 it/s {'ce': 1.224, 'kd': 2.647, 'ctc': 0.0, 'edge': 0.051, 'norm': 138.936}
+3300 1.08 it/s {'ce': 0.937, 'norm': 21.108}
+3400 1.06 it/s {'ce': 1.19, 'norm': 24.555}
+3500 1.05 it/s {'ce': 3.548, 'kd': 3.793, 'ctc': 0.0, 'edge': 0.063, 'norm': 209.343}
+3600 1.07 it/s {'ce': 0.634, 'norm': 24.391}
+3700 1.09 it/s {'ce': 0.741, 'kd': 1.478, 'ctc': 0.0, 'edge': 0.088, 'norm': 134.433}
+3800 1.06 it/s {'ce': 1.335, 'kd': 2.045, 'ctc': 0.0, 'edge': 0.041, 'norm': 97.734}
+3900 1.05 it/s {'ce': 0.957, 'norm': 22.001}
+4000 1.05 it/s {'ce': 1.327, 'kd': 2.233, 'ctc': 0.0, 'edge': 0.047, 'norm': 138.287}
+4100 1.12 it/s {'ce': 1.949, 'kd': 1.94, 'ctc': 0.0, 'edge': 0.052, 'norm': 112.514}
+4200 1.13 it/s {'ce': 0.62, 'norm': 18.77}
+validation {"step": 4293, "guard_errors": 15192, "val-cv-cy": 43.13, "val-cv-sw": 46.69, "val-fleurs-ar": 315.52, "val-fleurs-cy": 45.51, "val-fleurs-de": 79.95, "val-fleurs-el": 141.01, "val-fleurs-en": 73.99, "val-fleurs-es": 60.12, "val-fleurs-fr": 78.26, "val-fleurs-it": 64.82, "val-fleurs-ja": 342.55, "val-fleurs-ko": 108.31, "val-fleurs-nl": 77.39, "val-fleurs-pl": 95.02, "val-fleurs-pt": 60.28, "val-fleurs-sw": 51.64, "val-fleurs-vi": 229.28, "val-fleurs-zh": 343.09}
+4300 13.54 it/s {'ce': 1.329, 'kd': 1.577, 'ctc': 0.0, 'edge': 0.034, 'norm': 94.152}
+4400 0.76 it/s {'ce': 0.544, 'norm': 17.946}
+4500 0.73 it/s {'ce': 0.967, 'kd': 2.832, 'ctc': 0.0, 'edge': 0.036, 'norm': 132.567}
+4600 0.89 it/s {'ce': 2.337, 'kd': 2.293, 'ctc': 0.0, 'edge': 0.05, 'norm': 133.745}
+4700 0.99 it/s {'ce': 0.793, 'norm': 19.714}
+4800 0.90 it/s {'ce': 0.6, 'norm': 18.508}
+4900 0.85 it/s {'ce': 0.913, 'norm': 24.487}
+5000 1.00 it/s {'ce': 0.469, 'norm': 16.198}
+5100 1.05 it/s {'ce': 0.728, 'kd': 0.919, 'ctc': 0.0, 'edge': 0.054, 'norm': 106.875}
+5200 0.93 it/s {'ce': 1.184, 'kd': 1.682, 'ctc': 0.0, 'edge': 0.029, 'norm': 106.223}
+5300 1.02 it/s {'ce': 0.81, 'kd': 3.197, 'ctc': 0.0, 'edge': 0.032, 'norm': 170.471}
+5400 1.11 it/s {'ce': 1.503, 'kd': 2.236, 'ctc': 0.0, 'edge': 0.043, 'norm': 105.032}
+5500 1.06 it/s {'ce': 0.933, 'norm': 22.033}
+5600 1.06 it/s {'ce': 0.809, 'kd': 1.823, 'ctc': 0.0, 'edge': 0.035, 'norm': 126.925}
+5700 1.06 it/s {'ce': 0.607, 'norm': 20.437}
+5800 1.01 it/s {'ce': 0.82, 'norm': 24.867}
+5900 1.06 it/s {'ce': 0.68, 'kd': 0.77, 'ctc': 0.0, 'edge': 0.032, 'norm': 135.222}
+6000 1.04 it/s {'ce': 0.62, 'norm': 24.859}
+6100 1.05 it/s {'ce': 1.459, 'kd': 2.003, 'ctc': 0.0, 'edge': 0.039, 'norm': 130.395}
+6200 1.03 it/s {'ce': 0.947, 'norm': 27.645}
+6300 1.04 it/s {'ce': 2.102, 'kd': 2.092, 'ctc': 0.0, 'edge': 0.038, 'norm': 121.508}
+6400 1.06 it/s {'ce': 0.85, 'kd': 2.397, 'ctc': 0.0, 'edge': 0.045, 'norm': 172.193}
+6500 1.05 it/s {'ce': 0.747, 'norm': 22.426}
+6600 1.07 it/s {'ce': 0.586, 'norm': 16.493}
+6700 1.03 it/s {'ce': 2.352, 'kd': 3.283, 'ctc': 0.0, 'edge': 0.047, 'norm': 176.313}
+6800 1.05 it/s {'ce': 0.603, 'kd': 1.335, 'ctc': 0.0, 'edge': 0.027, 'norm': 203.546}
+6900 1.09 it/s {'ce': 0.869, 'kd': 4.242, 'ctc': 0.0, 'edge': 0.09, 'norm': 273.105}
+7000 1.03 it/s {'ce': 1.18, 'kd': 2.488, 'ctc': 2.043, 'edge': 0.036, 'norm': 138.137}
+7100 1.05 it/s {'ce': 0.416, 'norm': 16.404}
+7200 1.04 it/s {'ce': 0.571, 'norm': 16.25}
+7300 1.05 it/s {'ce': 1.404, 'kd': 2.579, 'ctc': 0.0, 'edge': 0.033, 'norm': 135.525}
+7400 1.02 it/s {'ce': 2.645, 'kd': 2.634, 'ctc': 0.0, 'edge': 0.049, 'norm': 163.167}
+7500 1.04 it/s {'ce': 0.572, 'norm': 19.924}
+7600 1.04 it/s {'ce': 0.809, 'kd': 1.252, 'ctc': 0.0, 'edge': 0.06, 'norm': 113.429}
+7700 0.87 it/s {'ce': 0.52, 'norm': 15.248}
+7800 1.02 it/s {'ce': 0.619, 'norm': 17.801}
+7900 1.04 it/s {'ce': 0.706, 'norm': 20.017}
+8000 0.94 it/s {'ce': 0.491, 'norm': 15.759}
+8100 0.93 it/s {'ce': 0.706, 'norm': 19.485}
+8200 1.06 it/s {'ce': 0.309, 'norm': 16.263}
+8300 0.94 it/s {'ce': 1.072, 'kd': 2.373, 'ctc': 0.0, 'edge': 0.047, 'norm': 178.591}
+8400 1.05 it/s {'ce': 2.376, 'kd': 2.365, 'ctc': 0.0, 'edge': 0.04, 'norm': 139.739}
+8500 0.82 it/s {'ce': 0.722, 'norm': 19.347}
+validation {"step": 8586, "guard_errors": 8200, "val-cv-cy": 31.06, "val-cv-sw": 46.3, "val-fleurs-ar": 104.43, "val-fleurs-cy": 36.95, "val-fleurs-de": 64.69, "val-fleurs-el": 78.22, "val-fleurs-en": 64.58, "val-fleurs-es": 47.62, "val-fleurs-fr": 60.14, "val-fleurs-it": 49.6, "val-fleurs-ja": 123.99, "val-fleurs-ko": 64.06, "val-fleurs-nl": 70.57, "val-fleurs-pl": 89.57, "val-fleurs-pt": 50.99, "val-fleurs-sw": 33.32, "val-fleurs-vi": 91.35, "val-fleurs-zh": 218.75}
+8600 6.83 it/s {'ce': 1.328, 'kd': 2.085, 'ctc': 0.0, 'edge': 0.047, 'norm': 110.072}
+8700 0.58 it/s {'ce': 0.639, 'kd': 1.403, 'ctc': 0.0, 'edge': 0.031, 'norm': 230.033}
+8800 0.71 it/s {'ce': 2.332, 'kd': 2.296, 'ctc': 0.0, 'edge': 0.045, 'norm': 122.672}
+8900 0.90 it/s {'ce': 1.842, 'kd': 2.821, 'ctc': 0.0, 'edge': 0.045, 'norm': 157.836}
+9000 0.85 it/s {'ce': 0.925, 'kd': 4.222, 'ctc': 0.0, 'edge': 0.039, 'norm': 326.397}
+9100 0.99 it/s {'ce': 0.863, 'kd': 2.246, 'ctc': 0.0, 'edge': 0.037, 'norm': 104.617}
+9200 1.01 it/s {'ce': 1.604, 'kd': 1.807, 'ctc': 0.0, 'edge': 0.055, 'norm': 96.516}
+9300 0.87 it/s {'ce': 1.335, 'kd': 2.151, 'ctc': 0.0, 'edge': 0.031, 'norm': 147.105}
+9400 1.00 it/s {'ce': 0.353, 'norm': 15.192}
+9500 1.04 it/s {'ce': 0.55, 'norm': 19.553}
+9600 0.89 it/s {'ce': 0.777, 'kd': 1.416, 'ctc': 0.0, 'edge': 0.032, 'norm': 113.304}

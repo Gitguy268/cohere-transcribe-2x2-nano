@@ -1,0 +1,22 @@
+cohere-transcribe-2x2-nano
+Copyright 2026 Lucas Van De Weerd
+
+This is a modified version of Cohere Transcribe 2 Nano (CohereLabs/cohere-transcribe-2.0-nano, revision 5c711e6),
+by Cohere and Cohere Labs, licensed under the Apache License 2.0. It is not made, reviewed or supported by Cohere.
+"Cohere" is used only to say where the model comes from.
+
+Changes to the original model:
+- encoder, decoder and embedding weights fine-tuned for Welsh (cy) and Swahili (sw)
+- cy and sw added to chat_template.jinja and processor_config.json
+- the word-timing heads and the batch-norm statistics are unchanged
+- MLX and GGUF conversions of the changed weights
+
+Teacher for the 14 original languages: CohereLabs/cohere-transcribe-2.0 (Apache License 2.0).
+
+Training data:
+- Mozilla Common Voice 17.0, Welsh and Swahili (CC0 1.0)
+- FLEURS, Welsh and Swahili (Google, CC BY 4.0)
+- YODAS2 via espnet/yodas2.1, 14 languages (CC BY 4.0 according to its page; speech from YouTube videos)
+
+tests/clips holds two FLEURS test recordings (CC BY 4.0), converted to FLAC.
+export_gguf.py runs the converter of transcribe.cpp (MIT License), which is not included here.

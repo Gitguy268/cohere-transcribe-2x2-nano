@@ -1,0 +1,8 @@
+torch
+torchaudio
+transformers==5.27.1
+huggingface_hub
+pyarrow
+rapidfuzz
+soundfile
+soxr

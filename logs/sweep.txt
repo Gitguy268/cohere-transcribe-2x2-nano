@@ -1,0 +1,41 @@
+$ train.py label /kaggle/input/notebooks/lucasvandeweerd/ct2x2-data /kaggle/working/labels
+kept {'ar': 187, 'de': 1175, 'el': 1002, 'en': 1312, 'es': 1351, 'fr': 1443, 'it': 1435, 'ja': 1049, 'ko': 1124, 'nl': 1224, 'pl': 1249, 'pt': 1353, 'vi': 256, 'zh': 1083} of 23460
+$ train.py fit /kaggle/input/notebooks/lucasvandeweerd/ct2x2-data /kaggle/working/labels /kaggle/working/lr2e5 --lr 2e-5 --audio 90 --old-share 0.4 --total 20000 --stop 1500 --hours 1
+validation {"step": 0, "guard_errors": 441, "val-cv-cy": 101.22, "val-cv-sw": 97.97, "val-fleurs-ar": 10.59, "val-fleurs-cy": 100.12, "val-fleurs-de": 3.87, "val-fleurs-el": 9.94, "val-fleurs-en": 2.95, "val-fleurs-es": 2.38, "val-fleurs-fr": 3.8, "val-fleurs-it": 2.17, "val-fleurs-ja": 4.69, "val-fleurs-ko": 4.35, "val-fleurs-nl": 5.65, "val-fleurs-pl": 5.92, "val-fleurs-pt": 2.77, "val-fleurs-sw": 99.16, "val-fleurs-vi": 5.49, "val-fleurs-zh": 6.69}
+100 0.15 it/s {'ce': 0.971, 'norm': 55.91}
+200 0.86 it/s {'ce': 0.074, 'kd': 0.043, 'ctc': 0.0, 'edge': 0.001, 'norm': 28.028}
+300 0.93 it/s {'ce': 0.326, 'kd': 0.044, 'ctc': 0.0, 'edge': 0.002, 'norm': 28.361}
+400 0.92 it/s {'ce': 0.792, 'norm': 28.834}
+500 0.90 it/s {'ce': 0.234, 'kd': 0.185, 'ctc': 0.0, 'edge': 0.011, 'norm': 43.125}
+600 0.95 it/s {'ce': 0.984, 'norm': 34.102}
+700 0.92 it/s {'ce': 0.187, 'kd': 0.154, 'ctc': 0.0, 'edge': 0.008, 'norm': 42.115}
+800 0.93 it/s {'ce': 0.336, 'kd': 0.307, 'ctc': 0.0, 'edge': 0.019, 'norm': 69.614}
+900 0.92 it/s {'ce': 0.311, 'kd': 0.275, 'ctc': 0.0, 'edge': 0.009, 'norm': 61.733}
+1000 0.95 it/s {'ce': 0.776, 'norm': 29.266}
+1100 0.96 it/s {'ce': 0.758, 'norm': 29.806}
+1200 0.95 it/s {'ce': 0.29, 'kd': 0.247, 'ctc': 0.854, 'edge': 0.009, 'norm': 60.057}
+1300 0.92 it/s {'ce': 0.31, 'kd': 0.287, 'ctc': 0.0, 'edge': 0.006, 'norm': 66.822}
+1400 0.89 it/s {'ce': 0.337, 'kd': 0.299, 'ctc': 0.0, 'edge': 0.017, 'norm': 54.323}
+1500 0.90 it/s {'ce': 0.497, 'kd': 0.495, 'ctc': 0.0, 'edge': 0.013, 'norm': 97.365}
+validation {"step": 1500, "guard_errors": 2450, "val-cv-cy": 46.23, "val-cv-sw": 41.23, "val-fleurs-ar": 26.11, "val-fleurs-cy": 49.88, "val-fleurs-de": 18.91, "val-fleurs-el": 64.48, "val-fleurs-en": 14.39, "val-fleurs-es": 10.71, "val-fleurs-fr": 40.94, "val-fleurs-it": 12.25, "val-fleurs-ja": 15.57, "val-fleurs-ko": 14.2, "val-fleurs-nl": 38.01, "val-fleurs-pl": 47.39, "val-fleurs-pt": 12.45, "val-fleurs-sw": 50.27, "val-fleurs-vi": 33.78, "val-fleurs-zh": 54.93}
+old languages collapsed: stopping
+stopped at {'step': 1500, 'epoch': 0, 'batch': 1500, 'guard': 441}
+$ train.py fit /kaggle/input/notebooks/lucasvandeweerd/ct2x2-data /kaggle/working/labels /kaggle/working/lr1e5 --lr 1e-5 --audio 90 --old-share 0.4 --total 20000 --stop 1500 --hours 1
+validation {"step": 0, "guard_errors": 441, "val-cv-cy": 101.22, "val-cv-sw": 97.97, "val-fleurs-ar": 10.59, "val-fleurs-cy": 100.12, "val-fleurs-de": 3.87, "val-fleurs-el": 9.94, "val-fleurs-en": 2.95, "val-fleurs-es": 2.38, "val-fleurs-fr": 3.8, "val-fleurs-it": 2.17, "val-fleurs-ja": 4.69, "val-fleurs-ko": 4.35, "val-fleurs-nl": 5.65, "val-fleurs-pl": 5.92, "val-fleurs-pt": 2.77, "val-fleurs-sw": 99.16, "val-fleurs-vi": 5.49, "val-fleurs-zh": 6.69}
+100 0.33 it/s {'ce': 1.02, 'norm': 54.137}
+200 0.93 it/s {'ce': 0.064, 'kd': 0.034, 'ctc': 0.0, 'edge': 0.0, 'norm': 26.197}
+300 0.93 it/s {'ce': 0.315, 'kd': 0.015, 'ctc': 0.0, 'edge': 0.001, 'norm': 26.834}
+400 0.92 it/s {'ce': 0.769, 'norm': 31.287}
+500 0.90 it/s {'ce': 0.133, 'kd': 0.095, 'ctc': 0.0, 'edge': 0.004, 'norm': 35.381}
+600 0.94 it/s {'ce': 0.837, 'norm': 30.745}
+700 0.92 it/s {'ce': 0.076, 'kd': 0.055, 'ctc': 0.0, 'edge': 0.003, 'norm': 20.352}
+800 0.93 it/s {'ce': 0.149, 'kd': 0.143, 'ctc': 0.0, 'edge': 0.009, 'norm': 40.095}
+900 0.92 it/s {'ce': 0.164, 'kd': 0.131, 'ctc': 0.0, 'edge': 0.004, 'norm': 39.91}
+1000 0.95 it/s {'ce': 0.626, 'norm': 28.339}
+1100 0.96 it/s {'ce': 0.611, 'norm': 29.039}
+1200 0.94 it/s {'ce': 0.106, 'kd': 0.072, 'ctc': 2.07, 'edge': 0.005, 'norm': 42.206}
+1300 0.91 it/s {'ce': 0.085, 'kd': 0.071, 'ctc': 0.0, 'edge': 0.003, 'norm': 35.005}
+1400 0.88 it/s {'ce': 0.149, 'kd': 0.109, 'ctc': 0.0, 'edge': 0.007, 'norm': 33.396}
+1500 0.90 it/s {'ce': 0.202, 'kd': 0.196, 'ctc': 0.0, 'edge': 0.005, 'norm': 49.933}
+validation {"step": 1500, "guard_errors": 863, "val-cv-cy": 41.19, "val-cv-sw": 34.61, "val-fleurs-ar": 13.79, "val-fleurs-cy": 44.11, "val-fleurs-de": 8.43, "val-fleurs-el": 21.35, "val-fleurs-en": 4.8, "val-fleurs-es": 4.46, "val-fleurs-fr": 9.06, "val-fleurs-it": 4.35, "val-fleurs-ja": 7.82, "val-fleurs-ko": 5.8, "val-fleurs-nl": 14.42, "val-fleurs-pl": 16.59, "val-fleurs-pt": 6.32, "val-fleurs-sw": 32.28, "val-fleurs-vi": 12.15, "val-fleurs-zh": 13.93}
+stopped at {'step': 1500, 'epoch': 0, 'batch': 1500, 'guard': 441}

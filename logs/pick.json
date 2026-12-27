@@ -1,0 +1,147 @@
+{
+  "options": [
+    {
+      "snap": "work/fit/run/weights-011436",
+      "alpha": 1.0,
+      "new": {
+        "fleurs-cy": 22.32,
+        "cv-cy": 18.33,
+        "fleurs-sw": 13.26,
+        "cv-sw": 18.32
+      },
+      "guard": 551
+    },
+    {
+      "snap": "work/fit/run/weights-011436",
+      "alpha": 0.75,
+      "new": {
+        "fleurs-cy": 25.5,
+        "cv-cy": 20.85,
+        "fleurs-sw": 14.23,
+        "cv-sw": 20.81
+      },
+      "guard": 480
+    },
+    {
+      "snap": "work/fit/run/weights-011436",
+      "alpha": 0.7,
+      "new": {
+        "fleurs-cy": 28.03,
+        "cv-cy": 25.59,
+        "fleurs-sw": 15.64,
+        "cv-sw": 22.14
+      },
+      "guard": 478
+    },
+    {
+      "snap": "work/fit/run/weights-011436",
+      "alpha": 0.65,
+      "new": {
+        "fleurs-cy": 30.86,
+        "cv-cy": 30.84,
+        "fleurs-sw": 16.48,
+        "cv-sw": 24.01
+      },
+      "guard": 466
+    },
+    {
+      "snap": "work/fit/run/weights-011436",
+      "alpha": 0.6,
+      "new": {
+        "fleurs-cy": 35.46,
+        "cv-cy": 38.25,
+        "fleurs-sw": 19.16,
+        "cv-sw": 26.73
+      },
+      "guard": 461
+    },
+    {
+      "snap": "work/fit/run/weights-011436",
+      "alpha": 0.5,
+      "new": {
+        "fleurs-cy": 53.29,
+        "cv-cy": 57.23,
+        "fleurs-sw": 25.32,
+        "cv-sw": 34.92
+      },
+      "guard": 447
+    },
+    {
+      "snap": "work/fit/run/weights-014293",
+      "alpha": 1.0,
+      "new": {
+        "fleurs-cy": 21.36,
+        "cv-cy": 17.11,
+        "fleurs-sw": 12.09,
+        "cv-sw": 17.46
+      },
+      "guard": 522
+    },
+    {
+      "snap": "work/fit/run/weights-014293",
+      "alpha": 0.75,
+      "new": {
+        "fleurs-cy": 25.61,
+        "cv-cy": 20.92,
+        "fleurs-sw": 14.2,
+        "cv-sw": 19.88
+      },
+      "guard": 484
+    },
+    {
+      "snap": "work/fit/run/weights-014293",
+      "alpha": 0.7,
+      "new": {
+        "fleurs-cy": 27.77,
+        "cv-cy": 24.59,
+        "fleurs-sw": 15.1,
+        "cv-sw": 21.67
+      },
+      "guard": 474
+    },
+    {
+      "snap": "work/fit/run/weights-014293",
+      "alpha": 0.65,
+      "new": {
+        "fleurs-cy": 30.59,
+        "cv-cy": 31.78,
+        "fleurs-sw": 16.21,
+        "cv-sw": 22.99
+      },
+      "guard": 461
+    },
+    {
+      "snap": "work/fit/run/weights-014293",
+      "alpha": 0.6,
+      "new": {
+        "fleurs-cy": 35.58,
+        "cv-cy": 38.68,
+        "fleurs-sw": 18.18,
+        "cv-sw": 25.88
+      },
+      "guard": 455
+    },
+    {
+      "snap": "work/fit/run/weights-014293",
+      "alpha": 0.5,
+      "new": {
+        "fleurs-cy": 53.5,
+        "cv-cy": 56.72,
+        "fleurs-sw": 24.75,
+        "cv-sw": 33.9
+      },
+      "guard": 444
+    }
+  ],
+  "chosen": {
+    "snap": "work/fit/run/weights-014293",
+    "alpha": 0.7,
+    "new": {
+      "fleurs-cy": 27.77,
+      "cv-cy": 24.59,
+      "fleurs-sw": 15.1,
+      "cv-sw": 21.67
+    },
+    "guard": 474
+  }
+}
