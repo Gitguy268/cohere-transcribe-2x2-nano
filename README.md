@@ -31,7 +31,13 @@ audio, rate = soundfile.read("speech.wav", dtype="float32")  # 16 kHz, mono
 print(transcribe_cpp.Model(path).session().run(audio, language="cy").text)
 ```
 
-On a PC with an NVIDIA card, install `transcribe-cpp[cu12]` instead. There are also [ready-made programs without Python](https://github.com/handy-computer/transcribe.cpp/releases/tag/v0.6.0) for Windows, Linux and Mac: `transcribe-cli -m cohere-transcribe-2x2-nano-Q8_0.gguf -l cy speech.wav`. Release 0.6.0 is the version I tested.
+For an NVIDIA card, use this install line instead. The package for it is not on PyPI, so it needs the extra address:
+
+```
+pip install "transcribe-cpp[cu12]" huggingface_hub soundfile --extra-index-url https://handy-computer.github.io/transcribe.cpp/whl/cu12
+```
+
+I have not tested a graphics card on Windows or Linux yet. Version 0.6.0 of transcribe-cpp is the one I tested.
 
 ### Mac
 

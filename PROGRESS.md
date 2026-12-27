@@ -59,3 +59,6 @@ Budget: at most 24 Kaggle GPU hours (T4 x2, private jobs named ct2x2-*).
 - Correction: the first Mac memory figures (1.5 to 4.1 GB) included the 1.3 GB test file. Measured again with the small set.
   Mac speeds vary between runs (Q8_0: 10, 31, 31, 34 and 48x), so the pages give ranges.
 - Kaggle GPU quota used: 21.2 of 30 h.
+- The NVIDIA check failed at the install: `transcribe-cpp[cu12]` needs an extra package address, because that part is not on PyPI.
+  The pages had the same wrong command, and also linked to ready-made programs that release 0.6.0 does not contain. Both
+  corrected; the check is resubmitted with the right command.
