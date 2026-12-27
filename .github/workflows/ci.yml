@@ -27,3 +27,20 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install transcribe-cpp==0.6.0 huggingface_hub numpy soundfile soxr rapidfuzz
       - run: python tests/pc_check.py
+  formats:  # 120 FLEURS clips, started by hand
+    if: github.event_name == 'workflow_dispatch'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install transcribe-cpp==0.6.0 huggingface_hub numpy soundfile soxr rapidfuzz pyarrow psutil
+      - run: gh release download test-clips -p eval.arrow -D clips -R ${{ github.repository }}
+        env: {GH_TOKEN: "${{ github.token }}"}
+      - run: python check_formats.py gguf-cpu cohere-transcribe-2x2-nano-Q8_0.gguf clips result.json
+      - uses: actions/upload-artifact@v4
+        with: {name: "${{ matrix.os }}", path: result.json}
